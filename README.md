@@ -99,4 +99,3 @@ Clinical prior attention for automated bone age assessment. 2026.
 
 The source is released for academic inspection under the terms in [LICENSE](LICENSE). It is not approved as a medical device and must not be used to make clinical decisions.
 
-

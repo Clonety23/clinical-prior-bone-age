@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Research data and model artifacts are not part of the public repository.
+data/
+checkpoints/
+artifacts/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.dcm
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+

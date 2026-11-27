@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "Clinical Prior Attention for Bone Age Assessment"
+type: software
+version: 0.1.0
+date-released: 2026-11-27
+authors:
+  - family-names: Feng
+    given-names: Jiale
+  - family-names: Kuang
+    given-names: Xiaolei
+  - family-names: Yao
+    given-names: Hongjing
+  - family-names: Chen
+    given-names: Weibin
+  - family-names: Xu
+    given-names: Zhen
+  - family-names: Zhang
+    given-names: Xin
+
